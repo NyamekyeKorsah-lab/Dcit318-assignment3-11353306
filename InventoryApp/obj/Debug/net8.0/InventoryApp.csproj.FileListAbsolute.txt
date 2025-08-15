@@ -1,0 +1,14 @@
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\InventoryApp\bin\Debug\net8.0\InventoryApp.exe
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\InventoryApp\bin\Debug\net8.0\InventoryApp.deps.json
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\InventoryApp\bin\Debug\net8.0\InventoryApp.runtimeconfig.json
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\InventoryApp\bin\Debug\net8.0\InventoryApp.dll
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\InventoryApp\bin\Debug\net8.0\InventoryApp.pdb
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\InventoryApp\obj\Debug\net8.0\InventoryApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\InventoryApp\obj\Debug\net8.0\InventoryApp.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\InventoryApp\obj\Debug\net8.0\InventoryApp.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\InventoryApp\obj\Debug\net8.0\InventoryApp.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\InventoryApp\obj\Debug\net8.0\InventoryApp.dll
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\InventoryApp\obj\Debug\net8.0\refint\InventoryApp.dll
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\InventoryApp\obj\Debug\net8.0\InventoryApp.pdb
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\InventoryApp\obj\Debug\net8.0\InventoryApp.genruntimeconfig.cache
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\InventoryApp\obj\Debug\net8.0\ref\InventoryApp.dll

@@ -1,0 +1,14 @@
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\WareHouseManager\bin\Debug\net8.0\WareHouseManager.exe
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\WareHouseManager\bin\Debug\net8.0\WareHouseManager.deps.json
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\WareHouseManager\bin\Debug\net8.0\WareHouseManager.runtimeconfig.json
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\WareHouseManager\bin\Debug\net8.0\WareHouseManager.dll
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\WareHouseManager\bin\Debug\net8.0\WareHouseManager.pdb
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\WareHouseManager\obj\Debug\net8.0\WareHouseManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\WareHouseManager\obj\Debug\net8.0\WareHouseManager.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\WareHouseManager\obj\Debug\net8.0\WareHouseManager.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\WareHouseManager\obj\Debug\net8.0\WareHouseManager.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\WareHouseManager\obj\Debug\net8.0\WareHouseManager.dll
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\WareHouseManager\obj\Debug\net8.0\refint\WareHouseManager.dll
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\WareHouseManager\obj\Debug\net8.0\WareHouseManager.pdb
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\WareHouseManager\obj\Debug\net8.0\WareHouseManager.genruntimeconfig.cache
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\WareHouseManager\obj\Debug\net8.0\ref\WareHouseManager.dll

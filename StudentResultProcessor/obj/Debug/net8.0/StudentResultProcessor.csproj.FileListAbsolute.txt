@@ -1,0 +1,14 @@
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\StudentResultProcessor\bin\Debug\net8.0\StudentResultProcessor.exe
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\StudentResultProcessor\bin\Debug\net8.0\StudentResultProcessor.deps.json
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\StudentResultProcessor\bin\Debug\net8.0\StudentResultProcessor.runtimeconfig.json
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\StudentResultProcessor\bin\Debug\net8.0\StudentResultProcessor.dll
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\StudentResultProcessor\bin\Debug\net8.0\StudentResultProcessor.pdb
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\StudentResultProcessor\obj\Debug\net8.0\StudentResultProcessor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\StudentResultProcessor\obj\Debug\net8.0\StudentResultProcessor.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\StudentResultProcessor\obj\Debug\net8.0\StudentResultProcessor.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\StudentResultProcessor\obj\Debug\net8.0\StudentResultProcessor.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\StudentResultProcessor\obj\Debug\net8.0\StudentResultProcessor.dll
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\StudentResultProcessor\obj\Debug\net8.0\refint\StudentResultProcessor.dll
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\StudentResultProcessor\obj\Debug\net8.0\StudentResultProcessor.pdb
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\StudentResultProcessor\obj\Debug\net8.0\StudentResultProcessor.genruntimeconfig.cache
+C:\Users\ASUS\Desktop\DCIT 318\Dcit318-assignment3-11353306\StudentResultProcessor\obj\Debug\net8.0\ref\StudentResultProcessor.dll
